@@ -1,0 +1,47 @@
+body{
+    font-family: Cambria, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(10, 118, 150);
+}
+
+.container{
+    max-width: 65%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(5, 140, 182);
+    box-shadow: 0 4px 8px rgb(67, 88, 105);
+}
+
+h1,h2,p{
+    color: white;
+}
+
+input[type="text"]{
+    padding: 10px;
+    font-size: 16px;
+    width: 75%;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: rgb(10, 86, 179);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+button:hover{
+    background-color: rgb(6, 58, 122);
+}
+
+#responsiveData{
+    margin-top: 20px;
+    padding: 20px;
+    font-size: 20px;
+}
